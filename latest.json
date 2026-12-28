@@ -1,1 +1,8 @@
-{"version":"1.0.0","updatedAt":"2026-12-28T13:36:27Z","arm64Url":"https://github.com/mahmoudteirdev/Castly-Releases/releases/latest/download/castly-arm64.apk","arm64Bytes":39183788,"arm32Url":"https://github.com/mahmoudteirdev/Castly-Releases/releases/latest/download/castly-arm32.apk","arm32Bytes":30466526}
+{
+  "version": "1.0.1",
+  "updatedAt": "2026-12-28T20:30:55.705Z",
+  "arm64Url": "https://github.com/mahmoudteirdev/Castly-Releases/releases/latest/download/castly-arm64.apk",
+  "arm64Bytes": 39183784,
+  "arm32Url": "https://github.com/mahmoudteirdev/Castly-Releases/releases/latest/download/castly-arm32.apk",
+  "arm32Bytes": 30466522
+}
